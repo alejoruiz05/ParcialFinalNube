@@ -1,0 +1,6 @@
+.git
+terraform
+.gitignore
+.dockerignore
+buildspec.yml
+node_modules
